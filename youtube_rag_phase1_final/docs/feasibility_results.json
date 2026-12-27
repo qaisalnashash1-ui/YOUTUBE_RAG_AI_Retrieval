@@ -1,0 +1,40 @@
+{
+  "candidate_channels": {
+    "value": 651,
+    "videos": 824,
+    "files": [
+      "cctube_0.parquet",
+      "cctube_1.parquet",
+      "cctube_10.parquet",
+      "cctube_100.parquet",
+      "cctube_101.parquet",
+      "cctube_102.parquet",
+      "cctube_103.parquet",
+      "cctube_104.parquet",
+      "cctube_105.parquet",
+      "cctube_106.parquet",
+      "cctube_107.parquet"
+    ],
+    "pass": true
+  },
+  "api_live_channels": {
+    "value": 0.96,
+    "pass": true
+  },
+  "api_quota_used": {
+    "units": 12,
+    "search_calls": 1
+  },
+  "search_distinct_channels_per_call": 38,
+  "timestamps": {
+    "value": 3,
+    "synthetic_only": true,
+    "real_videos": 0,
+    "pass": true
+  },
+  "retrieval_runs": {
+    "value": 150,
+    "pass": true
+  },
+  "run_at": "2026-12-25T13:13:00+00:00"
+}
