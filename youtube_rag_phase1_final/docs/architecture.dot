@@ -1,0 +1,34 @@
+digraph architecture {
+	dpi=160 rankdir=TB
+	node [fontname=Helvetica shape=box style=rounded]
+	src [label="Sources
+Data API metadata, CC BY text, SRT/VTT"]
+	raw [label="Raw store
+provenance and fetch time"]
+	chunk [label="Clean and chunk
+200 words, 40 overlap, keep times"]
+	vec [label="FAISS index
+bge-small"]
+	bm [label="BM25 index"]
+	q [label="Question
+channel and date filters"]
+	ret [label="Top-5 retrieval"]
+	chk [label="Evidence strong enough?"]
+	llm [label="Language model
+answers from chunks only"]
+	no [label=Abstain]
+	ui [label="Interface
+answer, links, times, scores"]
+	src -> raw
+	raw -> chunk
+	chunk -> vec
+	chunk -> bm
+	vec -> ret
+	bm -> ret
+	q -> ret
+	ret -> chk
+	llm -> ui
+	no -> ui
+	chk -> llm [label=yes]
+	chk -> no [label=no]
+}
