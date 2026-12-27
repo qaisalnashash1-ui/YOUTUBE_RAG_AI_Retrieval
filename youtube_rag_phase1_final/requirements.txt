@@ -1,0 +1,8 @@
+google-api-python-client
+huggingface_hub
+pyarrow
+pandas
+rank_bm25
+sentence-transformers
+faiss-cpu
+graphviz

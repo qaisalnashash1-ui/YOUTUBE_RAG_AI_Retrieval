@@ -1,0 +1,16 @@
+query_id,type,query,grade_2_requires
+Q01,explain,Where is gradient descent explained?,How parameters move against the gradient
+Q02,explain,What is overfitting and how can it be prevented?,A definition and one remedy
+Q03,explain,How does a neural network learn using backpropagation?,Error passed back to update weights
+Q04,paraphrase,Why does my model do well in training but badly on new data?,Explains the generalisation gap
+Q05,how-to,How do I read a CSV file with pandas?,The function and its use
+Q06,how-to,How to write a for loop in Python,Syntax or a worked example
+Q07,compare,Difference between a list and a tuple in Python,"States a difference, such as mutability"
+Q08,compare,Supervised versus unsupervised learning,Contrasts labelled and unlabelled data
+Q09,explain,What does a p-value mean?,A meaning tied to the null hypothesis
+Q10,explain,Explain the derivative as a rate of change,Links derivative to slope or rate
+Q11,discovery,Videos about climate change and its causes,Discusses at least one cause
+Q12,discovery,Videos that introduce linear algebra,Introduces vectors or matrices
+Q13,summary,What are the main ideas about how vaccines work?,Describes the immune response
+Q14,paraphrase,How do plants make food from sunlight?,Describes photosynthesis
+Q15,abstain,What did a creator say in a video that has no transcript?,None exists; correct result is abstention
